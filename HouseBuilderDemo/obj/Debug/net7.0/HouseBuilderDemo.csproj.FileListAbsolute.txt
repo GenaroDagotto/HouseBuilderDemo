@@ -1,0 +1,15 @@
+/Users/carinavenanzetti/RiderProjects/HouseBuilderDemo/HouseBuilderDemo/bin/Debug/net7.0/HouseBuilderDemo
+/Users/carinavenanzetti/RiderProjects/HouseBuilderDemo/HouseBuilderDemo/bin/Debug/net7.0/HouseBuilderDemo.deps.json
+/Users/carinavenanzetti/RiderProjects/HouseBuilderDemo/HouseBuilderDemo/bin/Debug/net7.0/HouseBuilderDemo.runtimeconfig.json
+/Users/carinavenanzetti/RiderProjects/HouseBuilderDemo/HouseBuilderDemo/bin/Debug/net7.0/HouseBuilderDemo.dll
+/Users/carinavenanzetti/RiderProjects/HouseBuilderDemo/HouseBuilderDemo/bin/Debug/net7.0/HouseBuilderDemo.pdb
+/Users/carinavenanzetti/RiderProjects/HouseBuilderDemo/HouseBuilderDemo/obj/Debug/net7.0/HouseBuilderDemo.csproj.AssemblyReference.cache
+/Users/carinavenanzetti/RiderProjects/HouseBuilderDemo/HouseBuilderDemo/obj/Debug/net7.0/HouseBuilderDemo.GeneratedMSBuildEditorConfig.editorconfig
+/Users/carinavenanzetti/RiderProjects/HouseBuilderDemo/HouseBuilderDemo/obj/Debug/net7.0/HouseBuilderDemo.AssemblyInfoInputs.cache
+/Users/carinavenanzetti/RiderProjects/HouseBuilderDemo/HouseBuilderDemo/obj/Debug/net7.0/HouseBuilderDemo.AssemblyInfo.cs
+/Users/carinavenanzetti/RiderProjects/HouseBuilderDemo/HouseBuilderDemo/obj/Debug/net7.0/HouseBuilderDemo.csproj.CoreCompileInputs.cache
+/Users/carinavenanzetti/RiderProjects/HouseBuilderDemo/HouseBuilderDemo/obj/Debug/net7.0/HouseBuilderDemo.dll
+/Users/carinavenanzetti/RiderProjects/HouseBuilderDemo/HouseBuilderDemo/obj/Debug/net7.0/refint/HouseBuilderDemo.dll
+/Users/carinavenanzetti/RiderProjects/HouseBuilderDemo/HouseBuilderDemo/obj/Debug/net7.0/HouseBuilderDemo.pdb
+/Users/carinavenanzetti/RiderProjects/HouseBuilderDemo/HouseBuilderDemo/obj/Debug/net7.0/HouseBuilderDemo.genruntimeconfig.cache
+/Users/carinavenanzetti/RiderProjects/HouseBuilderDemo/HouseBuilderDemo/obj/Debug/net7.0/ref/HouseBuilderDemo.dll
